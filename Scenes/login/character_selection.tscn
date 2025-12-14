@@ -1,0 +1,113 @@
+[gd_scene load_steps=3 format=3 uid="uid://biojynww5qtk7"]
+
+[ext_resource type="Texture2D" uid="uid://ttbuam1qihfh" path="res://assets/ui/backgrounds/login_bg.jpg" id="1_7xccc"]
+[ext_resource type="Script" uid="uid://cnoun1us6t66w" path="res://scripts/UI/CharacterSelection.cs" id="1_ohr5u"]
+
+[node name="CharacterSelection" type="Control" unique_id=1176728403]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ohr5u")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1460010557]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7xccc")
+expand_mode = 3
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1818212421]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainPanel" type="Panel" parent="CenterContainer" unique_id=2133510432]
+custom_minimum_size = Vector2(800, 500)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/MainPanel" unique_id=891085394]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/MainPanel/MarginContainer" unique_id=999901979]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer" unique_id=610456266]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Select Character"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer" unique_id=457873439]
+layout_mode = 2
+
+[node name="CharacterTable" type="GridContainer" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer" unique_id=1816101894]
+layout_mode = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 10
+columns = 3
+
+[node name="HeaderName" type="Label" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/CharacterTable" unique_id=598617612]
+custom_minimum_size = Vector2(350, 30)
+layout_mode = 2
+text = "Character"
+
+[node name="HeaderLevel" type="Label" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/CharacterTable" unique_id=312035293]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+text = "Level"
+
+[node name="HeaderClass" type="Label" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/CharacterTable" unique_id=2038115131]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 2
+text = "Vocation"
+
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer" unique_id=955785967]
+layout_mode = 2
+
+[node name="ButtonsHBox" type="HBoxContainer" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer" unique_id=499107969]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CreateButton" type="Button" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/ButtonsHBox" unique_id=2044743542]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+text = "Create New"
+
+[node name="Spacer" type="Control" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/ButtonsHBox" unique_id=1725166597]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LogoutButton" type="Button" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/ButtonsHBox" unique_id=680589372]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "Logout"
+
+[node name="OkButton" type="Button" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/ButtonsHBox" unique_id=1462690903]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+disabled = true
+text = "Ok"
+
+[node name="StatusLabel" type="Label" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer" unique_id=1709512743]
+modulate = Color(1, 1, 1, 0.8)
+layout_mode = 2
+horizontal_alignment = 1

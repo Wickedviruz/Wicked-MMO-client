@@ -1,0 +1,77 @@
+[gd_scene load_steps=3 format=3 uid="uid://dk4w48cyoyvjj"]
+
+[ext_resource type="Texture2D" uid="uid://ttbuam1qihfh" path="res://assets/ui/backgrounds/login_bg.jpg" id="1_i4chc"]
+[ext_resource type="Script" uid="uid://b4d5jhrm1kbo1" path="res://scripts/UI/LoginPanel.cs" id="1_jtdsr"]
+
+[node name="LoginScreen" type="Node" unique_id=1896130066]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=314025134]
+
+[node name="Background" type="TextureRect" parent="UI" unique_id=800439012]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_i4chc")
+expand_mode = 3
+
+[node name="LoginPanel" type="Panel" parent="UI" unique_id=112560657]
+custom_minimum_size = Vector2(400, 300)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -150.0
+offset_right = 200.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jtdsr")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI/LoginPanel" unique_id=2134571302]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/LoginPanel/MarginContainer" unique_id=1763873506]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="UI/LoginPanel/MarginContainer/VBoxContainer" unique_id=1365520625]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Login to wicked server"
+horizontal_alignment = 1
+
+[node name="UsernameInput" type="LineEdit" parent="UI/LoginPanel/MarginContainer/VBoxContainer" unique_id=236076448]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+placeholder_text = "Username"
+
+[node name="PasswordInput" type="LineEdit" parent="UI/LoginPanel/MarginContainer/VBoxContainer" unique_id=545821634]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+placeholder_text = "Password"
+secret = true
+
+[node name="LoginButton" type="Button" parent="UI/LoginPanel/MarginContainer/VBoxContainer" unique_id=565623840]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Login"
+
+[node name="StatusLabel" type="Label" parent="UI/LoginPanel/MarginContainer/VBoxContainer" unique_id=1767829148]
+modulate = Color(0.5167645, 0.5167645, 0.5167645, 1)
+layout_mode = 2
+text = "Enter your credentials"
+horizontal_alignment = 1

@@ -1,0 +1,23 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.import/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Exports / builds
+exports/
+build/
+dist/
+
+# Logs
+*.log
+
+.mono/
+.dotnet/
+bin/
+obj/
